@@ -1,0 +1,63 @@
+body {
+	font-family: Arial,sans-serif;
+	margin:0;
+	background-color:lightgrey;
+}
+
+header {background: grey;
+       color;white;
+       padding;15pixels;
+       text-align: center;
+}
+
+nav {background: lightgrey; 
+    padding: 10pixels;
+    text-align: center;
+}
+
+nav a {color: white;
+      margin:10pixels;
+      text-decoration:none; 
+      font-weight:bold;
+  }
+
+nav a:hover {
+	color:white;
+}
+
+.container{
+	padding:20pixels;
+}
+
+.banner {
+	background: url('https://via.placeholder.com/1200*400')no-repeat center;
+	background-size: cover;
+	color: white;
+	padding:100pixels*20pixels;
+	text-align: center;
+}
+
+footer {
+	background: lightgrey;
+	color: white;
+	text-align: center;
+	padding: 10pixels;
+}
+
+table {
+	width: 100%;
+	boarder-collapse:collapse;
+}
+
+table,th,td {
+	boarder:1pixel solid black;
+	padding: 10pixels;
+	text-align: center;
+}
+
+form input,form button {
+	padding: 10pixels;
+	margin: 5pixels;
+	width: 100%;
+}
+
